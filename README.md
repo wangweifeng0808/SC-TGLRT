@@ -1,5 +1,7 @@
 # SC-TGLRT
 
+[中文说明](README_zh.md)
+
 Single-file MATLAB implementation of **Spatially Correlated Tensor GLRT for Multipixel Hyperspectral Anomaly Detection**.
 
 Place `SC_TGLRT.m` on the MATLAB path. For a real hyperspectral cube `data` of size rows × columns × bands, run:
